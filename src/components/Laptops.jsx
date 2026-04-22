@@ -41,7 +41,7 @@ const Laptops = () => {
             </div>
           ))
         ) : (
-          <p>No laptops available.</p>
+          <p>No laptops available here.</p>
         )}
       </div>
     </div>
